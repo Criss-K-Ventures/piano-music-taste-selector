@@ -68,8 +68,12 @@
   <section class="screen hidden" id="done">
     <div class="done-card">
       <svg class="hero-logo" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo"/></svg>
-      <h1 data-t="doneTitle"></h1>
+      <h1 id="doneTitle"></h1>
       <p class="lead" id="doneLead"></p>
+      <div class="more hidden" id="moreBox">
+        <p id="moreQ"></p>
+        <button class="primary" id="moreBtn" type="button" data-t="moreYes"></button>
+      </div>
       <div id="doneLists"></div>
       <div class="done-buttons">
         <button class="secondary" id="reviewBtn" type="button" data-t="review"></button>

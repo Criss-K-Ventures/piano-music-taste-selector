@@ -22,6 +22,12 @@ Row level security is on with no policies, so the public key can only call the f
 `register_device`, `cast_vote`, `remove_vote`, `my_votes` and `deck_results` (the last one needs the results key
 stored in `private.settings`).
 
+## Rounds
+
+A song with `"round": 2` is held back: the listener first rates every round 1 song, gets a "job done" screen,
+and only hears round 2 after tapping "Yes, I want to hear more". Songs already chosen for the book are left out
+of the deck file.
+
 ## Add a new deck
 
 1. Put the MP3s in `public/audio/`.

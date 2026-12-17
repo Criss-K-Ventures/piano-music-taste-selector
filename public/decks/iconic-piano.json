@@ -20,9 +20,9 @@
     "en": "The little dance from Anna Magdalena Bach's notebook - everyone's first Bach.",
     "lv": "Mazā deja no Annas Magdalēnas Bahas nošu burtnīcas - katra pianista pirmais Bahs."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Minuet+in+G+major+BWV+Anh+114+piano",
-   "audio": "audio/minuet_g.mp3"
+   "audio": "audio/minuet_g.mp3",
+   "round": 2
   },
   {
    "id": "old_french",
@@ -39,9 +39,9 @@
     "en": "A wistful, singing tune from Tchaikovsky's Children's Album.",
     "lv": "Skumja, dziedoša melodija no Čaikovska \"Bērnu albuma\"."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Tchaikovsky+Old+French+Song+Op+39+No+16+piano",
-   "audio": "audio/old_french.mp3"
+   "audio": "audio/old_french.mp3",
+   "round": 1
   },
   {
    "id": "prelude7",
@@ -58,9 +58,9 @@
     "en": "Sixteen bars of pure grace - a gentle mazurka in miniature.",
     "lv": "Sešpadsmit takti tīras grācijas - maiga mazurka miniatūrā."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Chopin+Prelude+Op+28+No+7+A+major",
-   "audio": "audio/prelude7.mp3"
+   "audio": "audio/prelude7.mp3",
+   "round": 1
   },
   {
    "id": "burg_arabesque",
@@ -77,9 +77,9 @@
     "en": "A sparkling, energetic study that sounds harder than it is.",
     "lv": "Dzirkstoša, enerģiska etīde, kas skan grūtāk, nekā ir."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Burgmuller+Arabesque+Op+100+No+2",
-   "audio": "audio/burg_arabesque.mp3"
+   "audio": "audio/burg_arabesque.mp3",
+   "round": 1
   },
   {
    "id": "burg_ballade",
@@ -96,9 +96,9 @@
     "en": "Dark, galloping and theatrical - a little ghost story.",
     "lv": "Tumša, auļojoša un teatrāla - maza spoku pasaka."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Burgmuller+Ballade+Op+100+No+15",
-   "audio": "audio/burg_ballade.mp3"
+   "audio": "audio/burg_ballade.mp3",
+   "round": 2
   },
   {
    "id": "prelude4",
@@ -115,9 +115,9 @@
     "en": "Slow sinking chords under a lonely melody; played at Chopin's own funeral.",
     "lv": "Lēni grimstoši akordi zem vientuļas melodijas; skanēja paša Šopēna bērēs."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Chopin+Prelude+Op+28+No+4+E+minor",
-   "audio": "audio/prelude4.mp3"
+   "audio": "audio/prelude4.mp3",
+   "round": 2
   },
   {
    "id": "gymnopedie",
@@ -134,9 +134,9 @@
     "en": "Floating, timeless and calm - the original 'ambient' piano piece.",
     "lv": "Peldoša, mūžīga un mierīga - pirmais \"ambientais\" klavierskaņdarbs."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Satie+Gymnopedie+No+1",
-   "audio": "audio/gymnopedie.mp3"
+   "audio": "audio/gymnopedie.mp3",
+   "round": 2
   },
   {
    "id": "bach_prelude_c",
@@ -153,47 +153,9 @@
     "en": "Flowing broken chords - the harmony behind Gounod's Ave Maria.",
     "lv": "Plūstoši lauzti akordi - harmonija, uz kuras balstās Guno \"Ave Maria\"."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Bach+Prelude+in+C+major+BWV+846",
-   "audio": "audio/bach_prelude_c.mp3"
-  },
-  {
-   "id": "fur_elise",
-   "title": "Für Elise",
-   "opus": "WoO 59",
-   "composer": "Ludwig van Beethoven",
-   "life": "1770-1827",
-   "year": 1810,
-   "era": "Classical",
-   "level": 1,
-   "mood": "Tender",
-   "minutes": 3,
-   "blurb": {
-    "en": "The most recognised piano melody in the world.",
-    "lv": "Pasaulē atpazīstamākā klavieru melodija."
-   },
-   "requested": false,
-   "listen": "https://www.youtube.com/results?search_query=Beethoven+Fur+Elise+piano",
-   "audio": "audio/fur_elise.mp3"
-  },
-  {
-   "id": "bella_ciao",
-   "title": "Bella Ciao",
-   "opus": "Italian folk song, arranged for this book",
-   "composer": "Traditional",
-   "life": "",
-   "year": 1944,
-   "era": "Folk",
-   "level": 1,
-   "mood": "Joyful",
-   "minutes": 2.5,
-   "blurb": {
-    "en": "The beloved Italian partisan song - a march to sing along with. Requested by Mom.",
-    "lv": "Mīlētā itāļu partizānu dziesma - maršs, ko dziedāt līdzi. Mammas vēlējums."
-   },
-   "requested": true,
-   "listen": "https://open.spotify.com/track/3ISMDCuo2KDOC64nXz0Vah",
-   "audio": "audio/bella_ciao.mp3"
+   "audio": "audio/bach_prelude_c.mp3",
+   "round": 1
   },
   {
    "id": "grieg_album",
@@ -210,9 +172,9 @@
     "en": "A short, sighing lyric piece from Grieg's first Lyric Pieces.",
     "lv": "Īsa, nopūtām pilna liriska lapiņa no Grīga pirmajām \"Liriskajām pjesēm\"."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Grieg+Albumblatt+Op+12+No+7",
-   "audio": "audio/grieg_album.mp3"
+   "audio": "audio/grieg_album.mp3",
+   "round": 2
   },
   {
    "id": "traumerei",
@@ -229,9 +191,9 @@
     "en": "Schumann's tender daydream from Scenes from Childhood.",
     "lv": "Šūmaņa maigais sapņojums no \"Bērnu ainām\"."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Schumann+Traumerei+Op+15+No+7+piano",
-   "audio": "audio/traumerei.mp3"
+   "audio": "audio/traumerei.mp3",
+   "round": 2
   },
   {
    "id": "brahms_waltz",
@@ -248,9 +210,9 @@
     "en": "Brahms's famous little 'lullaby' waltz.",
     "lv": "Brāmsa slavenais mazais \"šūpuļdziesmas\" valsis."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Brahms+Waltz+Op+39+No+15+piano",
-   "audio": "audio/brahms_waltz.mp3"
+   "audio": "audio/brahms_waltz.mp3",
+   "round": 1
   },
   {
    "id": "gnossienne",
@@ -267,9 +229,9 @@
     "en": "No bar lines, strange instructions and a hypnotic, exotic melody.",
     "lv": "Bez taktssvītrām, ar dīvainām norādēm un hipnotisku, eksotisku melodiju."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Satie+Gnossienne+No+1",
-   "audio": "audio/gnossienne.mp3"
+   "audio": "audio/gnossienne.mp3",
+   "round": 2
   },
   {
    "id": "goldberg",
@@ -286,9 +248,9 @@
     "en": "A serene, ornamented sarabande - the theme of Bach's great variations.",
     "lv": "Rāma, rotāta sarabande - Baha lielo variāciju tēma."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Bach+Goldberg+Variations+Aria+piano",
-   "audio": "audio/goldberg.mp3"
+   "audio": "audio/goldberg.mp3",
+   "round": 1
   },
   {
    "id": "promenade",
@@ -305,9 +267,9 @@
     "en": "Proud, bell-like chords - walking through a gallery.",
     "lv": "Lepni, zvanveidīgi akordi - pastaiga pa gleznu galeriju."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Mussorgsky+Promenade+Pictures+at+an+Exhibition+piano",
-   "audio": "audio/promenade.mp3"
+   "audio": "audio/promenade.mp3",
+   "round": 1
   },
   {
    "id": "k545",
@@ -324,28 +286,9 @@
     "en": "Mozart's sunny 'easy sonata' - clean, bright and elegant.",
     "lv": "Mocarta saulainā \"vieglā sonāte\" - tīra, gaiša un eleganta."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Mozart+Sonata+K+545+first+movement",
-   "audio": "audio/k545.mp3"
-  },
-  {
-   "id": "moonlight1",
-   "title": "Moonlight Sonata, 1st mvt",
-   "opus": "Op. 27 No. 2",
-   "composer": "Ludwig van Beethoven",
-   "life": "1770-1827",
-   "year": 1801,
-   "era": "Classical",
-   "level": 2,
-   "mood": "Melancholic",
-   "minutes": 6,
-   "blurb": {
-    "en": "Hushed triplets under a moonlit melody. Requested by Mom.",
-    "lv": "Klusas triolas zem mēnessgaismas melodijas. Mammas vēlējums."
-   },
-   "requested": true,
-   "listen": "https://www.youtube.com/results?search_query=Beethoven+Moonlight+Sonata+1st+movement",
-   "audio": "audio/moonlight1.mp3"
+   "audio": "audio/k545.mp3",
+   "round": 1
   },
   {
    "id": "pathetique2",
@@ -362,9 +305,9 @@
     "en": "One of the most beautiful slow melodies Beethoven ever wrote.",
     "lv": "Viena no skaistākajām lēnajām melodijām, ko Bēthovens jebkad uzrakstījis."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Beethoven+Pathetique+2nd+movement+Adagio+cantabile",
-   "audio": "audio/pathetique2.mp3"
+   "audio": "audio/pathetique2.mp3",
+   "round": 2
   },
   {
    "id": "waltz_bm",
@@ -381,9 +324,9 @@
     "en": "A nostalgic, salon waltz - the perfect first Chopin waltz.",
     "lv": "Nostalģisks salona valsis - ideāls pirmais Šopēna valsis."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Chopin+Waltz+B+minor+Op+69+No+2",
-   "audio": "audio/waltz_bm.mp3"
+   "audio": "audio/waltz_bm.mp3",
+   "round": 1
   },
   {
    "id": "nocturne_em",
@@ -400,9 +343,9 @@
     "en": "Teenage Chopin's heartfelt song over wide, rocking arpeggios.",
     "lv": "Jaunā Šopēna sirsnīga dziesma pār platiem, šūpojošiem arpēdžiem."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Chopin+Nocturne+E+minor+Op+72+No+1",
-   "audio": "audio/nocturne_em.mp3"
+   "audio": "audio/nocturne_em.mp3",
+   "round": 1
   },
   {
    "id": "gondola",
@@ -419,9 +362,9 @@
     "en": "A gently rocking boat song from the Songs without Words.",
     "lv": "Maigi šūpojoša laivinieka dziesma no \"Dziesmām bez vārdiem\"."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Mendelssohn+Venetian+Gondola+Song+Op+19+No+6",
-   "audio": "audio/gondola.mp3"
+   "audio": "audio/gondola.mp3",
+   "round": 2
   },
   {
    "id": "raindrop",
@@ -438,9 +381,9 @@
     "en": "A steady 'raindrop' note through sunshine and a dark storm.",
     "lv": "Vienmērīga \"lietus lāses\" nots cauri saulei un tumšai vētrai."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Chopin+Raindrop+Prelude+Op+28+No+15",
-   "audio": "audio/raindrop.mp3"
+   "audio": "audio/raindrop.mp3",
+   "round": 2
   },
   {
    "id": "entertainer",
@@ -457,9 +400,9 @@
     "en": "The cheeky ragtime classic made famous by 'The Sting'.",
     "lv": "Nebēdīgā regtaima klasika, ko slavenu padarīja filma \"Afēra\"."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Scott+Joplin+The+Entertainer+piano",
-   "audio": "audio/entertainer.mp3"
+   "audio": "audio/entertainer.mp3",
+   "round": 1
   },
   {
    "id": "consolation3",
@@ -476,47 +419,9 @@
     "en": "Liszt at his most gentle - a melody that floats like a nocturne.",
     "lv": "Lists vismaigākajā noskaņā - melodija, kas plūst kā noktirne."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Liszt+Consolation+No+3",
-   "audio": "audio/consolation3.mp3"
-  },
-  {
-   "id": "mountain_king",
-   "title": "In the Hall of the Mountain King",
-   "opus": "Op. 46 No. 4 (Peer Gynt)",
-   "composer": "Edvard Grieg",
-   "life": "1843-1907",
-   "year": 1875,
-   "era": "Romantic",
-   "level": 2,
-   "mood": "Dramatic",
-   "minutes": 2.5,
-   "blurb": {
-    "en": "The famous creeping theme that grows into a wild frenzy.",
-    "lv": "Slavenā ložņājošā tēma, kas izaug mežonīgā trakumā."
-   },
-   "requested": false,
-   "listen": "https://www.youtube.com/results?search_query=Grieg+In+the+Hall+of+the+Mountain+King+piano+solo",
-   "audio": "audio/mountain_king.mp3"
-  },
-  {
-   "id": "nocturne_9_2",
-   "title": "Nocturne in E-flat major",
-   "opus": "Op. 9 No. 2",
-   "composer": "Frédéric Chopin",
-   "life": "1810-1849",
-   "year": 1832,
-   "era": "Romantic",
-   "level": 3,
-   "mood": "Tender",
-   "minutes": 4.5,
-   "blurb": {
-    "en": "The most famous nocturne ever written. Requested by Mom.",
-    "lv": "Slavenākā jebkad uzrakstītā noktirne. Mammas vēlējums."
-   },
-   "requested": true,
-   "listen": "https://www.youtube.com/results?search_query=Chopin+Nocturne+Op+9+No+2+in+E+flat+major",
-   "audio": "audio/nocturne_9_2.mp3"
+   "audio": "audio/consolation3.mp3",
+   "round": 2
   },
   {
    "id": "alla_turca",
@@ -533,9 +438,9 @@
     "en": "Mozart's Turkish March - brilliant and impossible not to tap along to.",
     "lv": "Mocarta \"Turku maršs\" - spožs, un nav iespējams nesist takti līdzi."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Mozart+Rondo+alla+Turca+piano",
-   "audio": "audio/alla_turca.mp3"
+   "audio": "audio/alla_turca.mp3",
+   "round": 1
   },
   {
    "id": "fantasia_dm",
@@ -552,9 +457,9 @@
     "en": "From shadowy improvisation to a sunny D-major ending.",
     "lv": "No ēnainas improvizācijas līdz saulainām re mažora beigām."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Mozart+Fantasia+in+D+minor+K+397",
-   "audio": "audio/fantasia_dm.mp3"
+   "audio": "audio/fantasia_dm.mp3",
+   "round": 2
   },
   {
    "id": "arabesque1",
@@ -571,9 +476,9 @@
     "en": "Rippling triplets and golden light - young Debussy at his most lovely.",
     "lv": "Viļņojošas triolas un zelta gaisma - jaunais Debisī visskaistākajā noskaņā."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Debussy+Arabesque+No+1",
-   "audio": "audio/arabesque1.mp3"
+   "audio": "audio/arabesque1.mp3",
+   "round": 2
   },
   {
    "id": "clair_de_lune",
@@ -590,9 +495,9 @@
     "en": "Moonlight in sound - perhaps the most loved piano piece of all.",
     "lv": "Mēnessgaisma skaņās - varbūt pats mīlētākais klavierskaņdarbs."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Debussy+Clair+de+lune",
-   "audio": "audio/clair_de_lune.mp3"
+   "audio": "audio/clair_de_lune.mp3",
+   "round": 1
   },
   {
    "id": "impromptu3",
@@ -609,9 +514,9 @@
     "en": "An endless song floating over shimmering accompaniment.",
     "lv": "Bezgalīga dziesma, kas peld pār mirdzošu pavadījumu."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Schubert+Impromptu+Op+90+No+3+G+flat",
-   "audio": "audio/impromptu3.mp3"
+   "audio": "audio/impromptu3.mp3",
+   "round": 2
   },
   {
    "id": "impromptu2",
@@ -628,9 +533,9 @@
     "en": "Rushing, silky scales with a fiery middle section.",
     "lv": "Steidzīgas, zīdainas gammas ar ugunīgu vidusdaļu."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Schubert+Impromptu+Op+90+No+2+E+flat",
-   "audio": "audio/impromptu2.mp3"
+   "audio": "audio/impromptu2.mp3",
+   "round": 1
   },
   {
    "id": "maple_leaf",
@@ -647,9 +552,9 @@
     "en": "The 'King of Rags' - the hit that launched ragtime.",
     "lv": "\"Regtaimu karalis\" - hits, ar kuru sākās regtaims."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Scott+Joplin+Maple+Leaf+Rag+piano",
-   "audio": "audio/maple_leaf.mp3"
+   "audio": "audio/maple_leaf.mp3",
+   "round": 1
   },
   {
    "id": "minute_waltz",
@@ -666,9 +571,9 @@
     "en": "A little dog chasing its tail - light, fast and charming.",
     "lv": "Mazs sunītis, kas ķer savu asti - viegls, ātrs un burvīgs."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Chopin+Minute+Waltz+Op+64+No+1",
-   "audio": "audio/minute_waltz.mp3"
+   "audio": "audio/minute_waltz.mp3",
+   "round": 2
   },
   {
    "id": "intermezzo",
@@ -685,9 +590,9 @@
     "en": "Late Brahms: warm, intimate, deeply loving.",
     "lv": "Vēlīnais Brāmss: silts, intīms, dziļi mīlošs."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Brahms+Intermezzo+Op+118+No+2",
-   "audio": "audio/intermezzo.mp3"
+   "audio": "audio/intermezzo.mp3",
+   "round": 1
   },
   {
    "id": "rach_csharp",
@@ -704,9 +609,9 @@
     "en": "Three massive bell chords - the piece that made Rachmaninoff famous.",
     "lv": "Trīs vareni zvanu akordi - skaņdarbs, kas padarīja Rahmaņinovu slavenu."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Rachmaninoff+Prelude+C+sharp+minor+Op+3+No+2",
-   "audio": "audio/rach_csharp.mp3"
+   "audio": "audio/rach_csharp.mp3",
+   "round": 2
   },
   {
    "id": "fantaisie_impromptu",
@@ -723,9 +628,9 @@
     "en": "Swirling, stormy runs around one of Chopin's sweetest melodies.",
     "lv": "Virpuļojoši, vētraini pasāži ap vienu no Šopēna saldākajām melodijām."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Chopin+Fantaisie+Impromptu+Op+66",
-   "audio": "audio/fantaisie_impromptu.mp3"
+   "audio": "audio/fantaisie_impromptu.mp3",
+   "round": 2
   },
   {
    "id": "revolutionary",
@@ -742,9 +647,9 @@
     "en": "Chopin's furious reaction to the fall of Warsaw.",
     "lv": "Šopēna niknā atbilde uz Varšavas krišanu."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Chopin+Revolutionary+Etude+Op+10+No+12",
-   "audio": "audio/revolutionary.mp3"
+   "audio": "audio/revolutionary.mp3",
+   "round": 2
   },
   {
    "id": "moonlight3",
@@ -761,9 +666,9 @@
     "en": "The stormy finale - pure fire after the famous calm opening.",
     "lv": "Vētrainais fināls - tīra uguns pēc slavenā mierīgā sākuma."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Beethoven+Moonlight+Sonata+3rd+movement",
-   "audio": "audio/moonlight3.mp3"
+   "audio": "audio/moonlight3.mp3",
+   "round": 1
   },
   {
    "id": "great_gate",
@@ -780,9 +685,9 @@
     "en": "Grand hymns and ringing bells - a cathedral in sound.",
     "lv": "Vareni himni un skanoši zvani - katedrāle skaņās."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Mussorgsky+Great+Gate+of+Kiev+piano",
-   "audio": "audio/great_gate.mp3"
+   "audio": "audio/great_gate.mp3",
+   "round": 1
   },
   {
    "id": "rach_gminor",
@@ -799,28 +704,9 @@
     "en": "A thundering march with a dreamy, lyrical heart.",
     "lv": "Dārdošs maršs ar sapņainu, lirisku sirdi."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Rachmaninoff+Prelude+G+minor+Op+23+No+5",
-   "audio": "audio/rach_gminor.mp3"
-  },
-  {
-   "id": "troldhaugen",
-   "title": "Wedding Day at Troldhaugen",
-   "opus": "Op. 65 No. 6",
-   "composer": "Edvard Grieg",
-   "life": "1843-1907",
-   "year": 1896,
-   "era": "Romantic",
-   "level": 4,
-   "mood": "Joyful",
-   "minutes": 6,
-   "blurb": {
-    "en": "A festive wedding procession at Grieg's own home.",
-    "lv": "Svinīgs kāzu gājiens paša Grīga mājās."
-   },
-   "requested": false,
-   "listen": "https://www.youtube.com/results?search_query=Grieg+Wedding+Day+at+Troldhaugen",
-   "audio": "audio/troldhaugen.mp3"
+   "audio": "audio/rach_gminor.mp3",
+   "round": 2
   },
   {
    "id": "ballade1",
@@ -837,9 +723,10 @@
     "en": "A whole novel in music - and one of the summits of the piano repertoire.",
     "lv": "Vesels romāns mūzikā - viena no klavierrepertuāra virsotnēm."
    },
-   "requested": false,
    "listen": "https://www.youtube.com/results?search_query=Chopin+Ballade+No+1+G+minor",
-   "audio": "audio/ballade1.mp3"
+   "audio": "audio/ballade1.mp3",
+   "round": 2
   }
- ]
+ ],
+ "note": "Already chosen for the book and left out of the picker: Mom's requests (moonlight1, nocturne_9_2, bella_ciao) and fur_elise, mountain_king, troldhaugen. Round 1 = Criss's likes, round 2 = optional extras."
 }

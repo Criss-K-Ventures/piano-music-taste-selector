@@ -27,8 +27,13 @@
       stampYes: "Patīk", stampNo: "Nē", stampLove: "Ļoti!",
       doneTitle: "Paldies!",
       doneLead: (n, l) => `Tu noklausījies ${n} skaņdarbus, un ${l} no tiem tev patika.`,
+      round1Title: "Darbs padarīts! Paldies!",
+      round1Lead: (n, l) => `Tu noklausījies visus ${n} skaņdarbus, ko mēs tev izvēlējāmies, un ${l} no tiem tev patika. Ar to mums pietiek, lai saliktu tavu grāmatu.`,
+      moreQ: (n) => `Vai gribi noklausīties vēl ${n} skaņdarbus un izvēlēties vēl kādu?`,
+      moreYes: "Jā, gribu klausīties vēl",
+      allDoneLead: (n, l) => `Tu noklausījies visus ${n} skaņdarbus, un ${l} no tiem tev patika. Vairāk nekā nav - paldies!`,
       lovedH: "Ļoti patīk", likedH: "Patīk", notH: "Nepatīk",
-      review: "Pārskatīt visus vēlreiz",
+      review: "Pārklausīt vēlreiz",
       needName: "Lūdzu, ieraksti savu vārdu",
       offline: "Nav interneta - atbilde saglabāta, nosūtīsim vēlāk",
       saved: "Saglabāts",
@@ -58,8 +63,13 @@
       stampYes: "Like", stampNo: "Nope", stampLove: "Love!",
       doneTitle: "Thank you!",
       doneLead: (n, l) => `You listened to ${n} pieces and liked ${l} of them.`,
+      round1Title: "Job done! Thank you!",
+      round1Lead: (n, l) => `You listened to all ${n} pieces we picked for you and liked ${l} of them. That's all we need to put your book together.`,
+      moreQ: (n) => `Would you like to listen to ${n} more pieces and pick some more?`,
+      moreYes: "Yes, I want to hear more",
+      allDoneLead: (n, l) => `You listened to all ${n} pieces and liked ${l} of them. That's everything - thank you!`,
       lovedH: "Love it", likedH: "Like", notH: "Not for me",
-      review: "Go through them all again",
+      review: "Listen again",
       needName: "Please type your name",
       offline: "No internet - answer kept, it will be sent later",
       saved: "Saved",
@@ -157,24 +167,27 @@
     deck = await (await fetch(`decks/${id}.json`)).json();
     songs = deck.songs;
     votes = LS.get(`votes:${deck.id}`, {});
-    // Requested pieces first, then a mix of the rest, stable per device.
-    const req = songs.filter((s) => s.requested).map((s) => s.id);
-    const rest = seededShuffle(songs.filter((s) => !s.requested).map((s) => s.id), deviceId);
-    const order = [];
-    // Spread the requested pieces through the first part of the deck.
-    rest.forEach((id, i) => { order.push(id); if (i % 4 === 1 && req.length) order.push(req.shift()); });
-    order.push(...req);
-    LS.set(`order:${deck.id}`, LS.get(`order:${deck.id}`, order).filter((x) => songs.some((s) => s.id === x)));
-    const saved = LS.get(`order:${deck.id}`, order);
-    for (const id of order) if (!saved.includes(id)) saved.push(id);
-    queue = saved.filter((id) => !votes[id]);
+    buildQueue();
     // Merge votes saved on the server for this device.
     try {
       const rows = await rpc("my_votes", { p_device: deviceId, p_deck: deck.id });
       let changed = false;
       for (const r of rows || []) if (!votes[r.song_id]) { votes[r.song_id] = { vote: r.vote, listened: r.listened_sec }; changed = true; }
-      if (changed) { LS.set(`votes:${deck.id}`, votes); queue = queue.filter((id) => !votes[id]); }
+      if (changed) { LS.set(`votes:${deck.id}`, votes); buildQueue(); }
     } catch {}
+  }
+  // Round 1 = the hand-picked songs. Round 2 = optional extras, only after the listener asks for more.
+  let round = 1;
+  const roundOf = (s) => s.round || 1;
+  const roundIds = (r) => seededShuffle(songs.filter((s) => roundOf(s) === r).map((s) => s.id), deviceId + ":" + r);
+  const hasRound2 = () => songs.some((s) => roundOf(s) === 2);
+  const wantsMore = () => LS.get(`more:${deck.id}`, false);
+  function buildQueue() {
+    const r1 = roundIds(1).filter((id) => !votes[id]);
+    if (r1.length) { round = 1; queue = r1; return; }
+    const r2 = roundIds(2).filter((id) => !votes[id]);
+    round = hasRound2() && wantsMore() ? 2 : 1;
+    queue = round === 2 ? r2 : [];
   }
   const byId = (id) => songs.find((s) => s.id === id);
   const current = () => (queue.length ? byId(queue[0]) : null);
@@ -295,8 +308,9 @@
     updateCounters();
   }
   function updateCounters() {
-    const total = songs.length;
-    const done = Object.keys(votes).filter((id) => byId(id)).length;
+    const inRound = songs.filter((s) => roundOf(s) === round);
+    const total = inRound.length;
+    const done = inRound.filter((s) => votes[s.id]).length;
     $("counter").textContent = T[lang].counter(Math.min(done + 1, total), total);
     $("deckProgress").style.width = `${(done / total) * 100}%`;
     $("undoBtn").disabled = !history.length;
@@ -380,6 +394,8 @@
       enqueue({ fn: "remove_vote", body: { p_device: deviceId, p_deck: deck.id, p_song: h.id } });
     }
     LS.set(`votes:${deck.id}`, votes);
+    round = roundOf(byId(h.id));
+    if (round === 1) queue = queue.filter((x) => roundOf(byId(x)) === 1);
     queue = [h.id, ...queue.filter((x) => x !== h.id)];
     show("play");
     renderStack();
@@ -394,10 +410,17 @@
 
   function renderDone() {
     const rated = songs.filter((s) => votes[s.id]);
+    const r2Left = songs.filter((s) => roundOf(s) === 2 && !votes[s.id]).length;
+    const offerMore = r2Left > 0 && !wantsMore();
+    const allDone = !songs.some((s) => !votes[s.id]);
     const loved = rated.filter((s) => votes[s.id].vote === 2);
     const liked = rated.filter((s) => votes[s.id].vote === 1);
     const not = rated.filter((s) => votes[s.id].vote === -1);
-    $("doneLead").textContent = T[lang].doneLead(rated.length, loved.length + liked.length);
+    const likes = loved.length + liked.length;
+    $("doneTitle").textContent = offerMore ? t("round1Title") : t("doneTitle");
+    $("doneLead").textContent = offerMore ? T[lang].round1Lead(rated.length, likes) : allDone ? T[lang].allDoneLead(rated.length, likes) : T[lang].doneLead(rated.length, likes);
+    $("moreBox").classList.toggle("hidden", !offerMore);
+    $("moreQ").textContent = T[lang].moreQ(r2Left);
     const list = (h, arr) => arr.length ? `<div class="done-list"><h3>${esc(h)} (${arr.length})</h3><ul>${arr.map((s) => `<li>${esc(s.title)}<small>${esc(s.composer)}</small></li>`).join("")}</ul></div>` : "";
     $("doneLists").innerHTML = list(t("lovedH"), loved) + list(t("likedH"), liked) + list(t("notH"), not);
   }
@@ -432,8 +455,16 @@
   $("undoBtn").onclick = undo;
   $("reviewBtn").onclick = () => {
     reviewing = true;
-    queue = LS.get(`order:${deck.id}`, songs.map((s) => s.id)).slice();
+    round = wantsMore() ? 2 : 1;
+    queue = round === 2 ? [...roundIds(1), ...roundIds(2)] : roundIds(1);
     history = [];
+    show("play"); renderStack(); loadAudio(current());
+  };
+  $("moreBtn").onclick = () => {
+    LS.set(`more:${deck.id}`, true);
+    buildQueue();
+    history = [];
+    if (!current()) { renderDone(); return; }
     show("play"); renderStack(); loadAudio(current());
   };
   document.addEventListener("keydown", (e) => {
