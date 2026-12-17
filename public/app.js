@@ -441,6 +441,7 @@
     const name = $("nameInput").value.trim();
     if (!name) { toast(t("needName")); $("nameInput").focus(); return; }
     LS.set("name", name);
+    $("nameInput").blur();
     enqueue({ fn: "register_device", body: { p_device: deviceId, p_name: name, p_user_agent: navigator.userAgent } });
     started = true;
     if (!current()) { show("done"); renderDone(); updateCounters(); return; }
