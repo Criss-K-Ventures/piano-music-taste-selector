@@ -89,7 +89,7 @@ h1 { font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 
 .progress-fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--peach), var(--rose)); transition: width .35s ease; }
 
 /* Card stack */
-.stack { position: relative; flex: 1; min-height: 340px; max-height: 520px; }
+.stack { position: relative; flex: 1; min-height: 340px; max-height: 440px; }
 .card {
   position: absolute; inset: 0; border-radius: var(--radius); background: var(--card); color: var(--card-ink);
   box-shadow: 0 20px 50px rgba(0,0,0,.45); padding: 26px 24px 22px; display: flex; flex-direction: column;
@@ -110,7 +110,7 @@ h1 { font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 
 .card .opus { color: #7a7090; font-size: 14.5px; margin-bottom: 12px; }
 .card .composer { font-weight: 650; font-size: 17px; }
 .card .life { color: #7a7090; font-size: 14px; margin-top: 2px; }
-.card .blurb { margin-top: auto; font-family: var(--serif); font-size: 17px; line-height: 1.5; color: #3b3352; padding-top: 14px; }
+.card .blurb { margin-top: 4px; font-family: var(--serif); font-size: 17px; line-height: 1.5; color: #3b3352; padding-top: 14px; }
 .stamp {
   position: absolute; top: 112px; padding: 6px 14px; border: 4px solid; border-radius: 10px;
   font-weight: 800; font-size: 26px; letter-spacing: 1px; text-transform: uppercase; opacity: 0; pointer-events: none;

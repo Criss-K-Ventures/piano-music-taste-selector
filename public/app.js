@@ -73,7 +73,9 @@
       langBtn: "LV"
     }
   };
-  let lang = LS.get("lang", (navigator.language || "lv").toLowerCase().startsWith("en") ? "en" : "lv");
+  // Latvian unless the link says ?lang=en or the listener switched language before.
+  const urlLang = new URLSearchParams(location.search).get("lang");
+  let lang = urlLang === "en" || urlLang === "lv" ? urlLang : LS.get("lang", "lv");
   const t = (k) => T[lang][k];
 
   function applyText() {
