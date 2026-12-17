@@ -1,0 +1,845 @@
+{
+ "id": "iconic-piano",
+ "title": {
+  "lv": "Ikoniskie klavieru skaņdarbi",
+  "en": "Iconic piano pieces"
+ },
+ "songs": [
+  {
+   "id": "minuet_g",
+   "title": "Minuet in G major",
+   "opus": "BWV Anh. 114",
+   "composer": "Christian Petzold (attr. J.S. Bach)",
+   "life": "1677-1733",
+   "year": 1725,
+   "era": "Baroque",
+   "level": 1,
+   "mood": "Joyful",
+   "minutes": 1.5,
+   "blurb": {
+    "en": "The little dance from Anna Magdalena Bach's notebook - everyone's first Bach.",
+    "lv": "Mazā deja no Annas Magdalēnas Bahas nošu burtnīcas - katra pianista pirmais Bahs."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Minuet+in+G+major+BWV+Anh+114+piano",
+   "audio": "audio/minuet_g.mp3"
+  },
+  {
+   "id": "old_french",
+   "title": "Old French Song",
+   "opus": "Op. 39 No. 16",
+   "composer": "Pyotr Ilyich Tchaikovsky",
+   "life": "1840-1893",
+   "year": 1878,
+   "era": "Romantic",
+   "level": 1,
+   "mood": "Melancholic",
+   "minutes": 1.5,
+   "blurb": {
+    "en": "A wistful, singing tune from Tchaikovsky's Children's Album.",
+    "lv": "Skumja, dziedoša melodija no Čaikovska \"Bērnu albuma\"."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Tchaikovsky+Old+French+Song+Op+39+No+16+piano",
+   "audio": "audio/old_french.mp3"
+  },
+  {
+   "id": "prelude7",
+   "title": "Prelude in A major",
+   "opus": "Op. 28 No. 7",
+   "composer": "Frédéric Chopin",
+   "life": "1810-1849",
+   "year": 1839,
+   "era": "Romantic",
+   "level": 1,
+   "mood": "Tender",
+   "minutes": 0.8,
+   "blurb": {
+    "en": "Sixteen bars of pure grace - a gentle mazurka in miniature.",
+    "lv": "Sešpadsmit takti tīras grācijas - maiga mazurka miniatūrā."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Chopin+Prelude+Op+28+No+7+A+major",
+   "audio": "audio/prelude7.mp3"
+  },
+  {
+   "id": "burg_arabesque",
+   "title": "Arabesque",
+   "opus": "Op. 100 No. 2",
+   "composer": "Friedrich Burgmüller",
+   "life": "1806-1874",
+   "year": 1852,
+   "era": "Romantic",
+   "level": 1,
+   "mood": "Playful",
+   "minutes": 1,
+   "blurb": {
+    "en": "A sparkling, energetic study that sounds harder than it is.",
+    "lv": "Dzirkstoša, enerģiska etīde, kas skan grūtāk, nekā ir."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Burgmuller+Arabesque+Op+100+No+2",
+   "audio": "audio/burg_arabesque.mp3"
+  },
+  {
+   "id": "burg_ballade",
+   "title": "Ballade",
+   "opus": "Op. 100 No. 15",
+   "composer": "Friedrich Burgmüller",
+   "life": "1806-1874",
+   "year": 1852,
+   "era": "Romantic",
+   "level": 1,
+   "mood": "Dramatic",
+   "minutes": 2.5,
+   "blurb": {
+    "en": "Dark, galloping and theatrical - a little ghost story.",
+    "lv": "Tumša, auļojoša un teatrāla - maza spoku pasaka."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Burgmuller+Ballade+Op+100+No+15",
+   "audio": "audio/burg_ballade.mp3"
+  },
+  {
+   "id": "prelude4",
+   "title": "Prelude in E minor",
+   "opus": "Op. 28 No. 4",
+   "composer": "Frédéric Chopin",
+   "life": "1810-1849",
+   "year": 1839,
+   "era": "Romantic",
+   "level": 1,
+   "mood": "Melancholic",
+   "minutes": 2,
+   "blurb": {
+    "en": "Slow sinking chords under a lonely melody; played at Chopin's own funeral.",
+    "lv": "Lēni grimstoši akordi zem vientuļas melodijas; skanēja paša Šopēna bērēs."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Chopin+Prelude+Op+28+No+4+E+minor",
+   "audio": "audio/prelude4.mp3"
+  },
+  {
+   "id": "gymnopedie",
+   "title": "Gymnopédie No. 1",
+   "opus": "",
+   "composer": "Erik Satie",
+   "life": "1866-1925",
+   "year": 1888,
+   "era": "Modern",
+   "level": 1,
+   "mood": "Calm",
+   "minutes": 3.5,
+   "blurb": {
+    "en": "Floating, timeless and calm - the original 'ambient' piano piece.",
+    "lv": "Peldoša, mūžīga un mierīga - pirmais \"ambientais\" klavierskaņdarbs."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Satie+Gymnopedie+No+1",
+   "audio": "audio/gymnopedie.mp3"
+  },
+  {
+   "id": "bach_prelude_c",
+   "title": "Prelude in C major",
+   "opus": "BWV 846, Well-Tempered Clavier I",
+   "composer": "Johann Sebastian Bach",
+   "life": "1685-1750",
+   "year": 1722,
+   "era": "Baroque",
+   "level": 1,
+   "mood": "Calm",
+   "minutes": 2.5,
+   "blurb": {
+    "en": "Flowing broken chords - the harmony behind Gounod's Ave Maria.",
+    "lv": "Plūstoši lauzti akordi - harmonija, uz kuras balstās Guno \"Ave Maria\"."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Bach+Prelude+in+C+major+BWV+846",
+   "audio": "audio/bach_prelude_c.mp3"
+  },
+  {
+   "id": "fur_elise",
+   "title": "Für Elise",
+   "opus": "WoO 59",
+   "composer": "Ludwig van Beethoven",
+   "life": "1770-1827",
+   "year": 1810,
+   "era": "Classical",
+   "level": 1,
+   "mood": "Tender",
+   "minutes": 3,
+   "blurb": {
+    "en": "The most recognised piano melody in the world.",
+    "lv": "Pasaulē atpazīstamākā klavieru melodija."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Beethoven+Fur+Elise+piano",
+   "audio": "audio/fur_elise.mp3"
+  },
+  {
+   "id": "bella_ciao",
+   "title": "Bella Ciao",
+   "opus": "Italian folk song, arranged for this book",
+   "composer": "Traditional",
+   "life": "",
+   "year": 1944,
+   "era": "Folk",
+   "level": 1,
+   "mood": "Joyful",
+   "minutes": 2.5,
+   "blurb": {
+    "en": "The beloved Italian partisan song - a march to sing along with. Requested by Mom.",
+    "lv": "Mīlētā itāļu partizānu dziesma - maršs, ko dziedāt līdzi. Mammas vēlējums."
+   },
+   "requested": true,
+   "listen": "https://open.spotify.com/track/3ISMDCuo2KDOC64nXz0Vah",
+   "audio": "audio/bella_ciao.mp3"
+  },
+  {
+   "id": "grieg_album",
+   "title": "Album Leaf",
+   "opus": "Op. 12 No. 7",
+   "composer": "Edvard Grieg",
+   "life": "1843-1907",
+   "year": 1867,
+   "era": "Romantic",
+   "level": 1,
+   "mood": "Tender",
+   "minutes": 1.5,
+   "blurb": {
+    "en": "A short, sighing lyric piece from Grieg's first Lyric Pieces.",
+    "lv": "Īsa, nopūtām pilna liriska lapiņa no Grīga pirmajām \"Liriskajām pjesēm\"."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Grieg+Albumblatt+Op+12+No+7",
+   "audio": "audio/grieg_album.mp3"
+  },
+  {
+   "id": "traumerei",
+   "title": "Träumerei (Dreaming)",
+   "opus": "Op. 15 No. 7",
+   "composer": "Robert Schumann",
+   "life": "1810-1856",
+   "year": 1838,
+   "era": "Romantic",
+   "level": 1,
+   "mood": "Calm",
+   "minutes": 2.5,
+   "blurb": {
+    "en": "Schumann's tender daydream from Scenes from Childhood.",
+    "lv": "Šūmaņa maigais sapņojums no \"Bērnu ainām\"."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Schumann+Traumerei+Op+15+No+7+piano",
+   "audio": "audio/traumerei.mp3"
+  },
+  {
+   "id": "brahms_waltz",
+   "title": "Waltz in A-flat major",
+   "opus": "Op. 39 No. 15",
+   "composer": "Johannes Brahms",
+   "life": "1833-1897",
+   "year": 1865,
+   "era": "Romantic",
+   "level": 1,
+   "mood": "Tender",
+   "minutes": 1.5,
+   "blurb": {
+    "en": "Brahms's famous little 'lullaby' waltz.",
+    "lv": "Brāmsa slavenais mazais \"šūpuļdziesmas\" valsis."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Brahms+Waltz+Op+39+No+15+piano",
+   "audio": "audio/brahms_waltz.mp3"
+  },
+  {
+   "id": "gnossienne",
+   "title": "Gnossienne No. 1",
+   "opus": "",
+   "composer": "Erik Satie",
+   "life": "1866-1925",
+   "year": 1890,
+   "era": "Modern",
+   "level": 1,
+   "mood": "Mysterious",
+   "minutes": 3.5,
+   "blurb": {
+    "en": "No bar lines, strange instructions and a hypnotic, exotic melody.",
+    "lv": "Bez taktssvītrām, ar dīvainām norādēm un hipnotisku, eksotisku melodiju."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Satie+Gnossienne+No+1",
+   "audio": "audio/gnossienne.mp3"
+  },
+  {
+   "id": "goldberg",
+   "title": "Aria from the Goldberg Variations",
+   "opus": "BWV 988",
+   "composer": "Johann Sebastian Bach",
+   "life": "1685-1750",
+   "year": 1741,
+   "era": "Baroque",
+   "level": 2,
+   "mood": "Calm",
+   "minutes": 4,
+   "blurb": {
+    "en": "A serene, ornamented sarabande - the theme of Bach's great variations.",
+    "lv": "Rāma, rotāta sarabande - Baha lielo variāciju tēma."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Bach+Goldberg+Variations+Aria+piano",
+   "audio": "audio/goldberg.mp3"
+  },
+  {
+   "id": "promenade",
+   "title": "Promenade",
+   "opus": "Pictures at an Exhibition",
+   "composer": "Modest Mussorgsky",
+   "life": "1839-1881",
+   "year": 1874,
+   "era": "Romantic",
+   "level": 2,
+   "mood": "Majestic",
+   "minutes": 1.5,
+   "blurb": {
+    "en": "Proud, bell-like chords - walking through a gallery.",
+    "lv": "Lepni, zvanveidīgi akordi - pastaiga pa gleznu galeriju."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Mussorgsky+Promenade+Pictures+at+an+Exhibition+piano",
+   "audio": "audio/promenade.mp3"
+  },
+  {
+   "id": "k545",
+   "title": "Sonata in C major (Sonata facile), 1st mvt",
+   "opus": "K. 545",
+   "composer": "Wolfgang Amadeus Mozart",
+   "life": "1756-1791",
+   "year": 1788,
+   "era": "Classical",
+   "level": 2,
+   "mood": "Joyful",
+   "minutes": 4,
+   "blurb": {
+    "en": "Mozart's sunny 'easy sonata' - clean, bright and elegant.",
+    "lv": "Mocarta saulainā \"vieglā sonāte\" - tīra, gaiša un eleganta."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Mozart+Sonata+K+545+first+movement",
+   "audio": "audio/k545.mp3"
+  },
+  {
+   "id": "moonlight1",
+   "title": "Moonlight Sonata, 1st mvt",
+   "opus": "Op. 27 No. 2",
+   "composer": "Ludwig van Beethoven",
+   "life": "1770-1827",
+   "year": 1801,
+   "era": "Classical",
+   "level": 2,
+   "mood": "Melancholic",
+   "minutes": 6,
+   "blurb": {
+    "en": "Hushed triplets under a moonlit melody. Requested by Mom.",
+    "lv": "Klusas triolas zem mēnessgaismas melodijas. Mammas vēlējums."
+   },
+   "requested": true,
+   "listen": "https://www.youtube.com/results?search_query=Beethoven+Moonlight+Sonata+1st+movement",
+   "audio": "audio/moonlight1.mp3"
+  },
+  {
+   "id": "pathetique2",
+   "title": "Pathétique Sonata, 2nd mvt (Adagio cantabile)",
+   "opus": "Op. 13",
+   "composer": "Ludwig van Beethoven",
+   "life": "1770-1827",
+   "year": 1798,
+   "era": "Classical",
+   "level": 2,
+   "mood": "Tender",
+   "minutes": 5,
+   "blurb": {
+    "en": "One of the most beautiful slow melodies Beethoven ever wrote.",
+    "lv": "Viena no skaistākajām lēnajām melodijām, ko Bēthovens jebkad uzrakstījis."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Beethoven+Pathetique+2nd+movement+Adagio+cantabile",
+   "audio": "audio/pathetique2.mp3"
+  },
+  {
+   "id": "waltz_bm",
+   "title": "Waltz in B minor",
+   "opus": "Op. 69 No. 2",
+   "composer": "Frédéric Chopin",
+   "life": "1810-1849",
+   "year": 1829,
+   "era": "Romantic",
+   "level": 2,
+   "mood": "Melancholic",
+   "minutes": 3.5,
+   "blurb": {
+    "en": "A nostalgic, salon waltz - the perfect first Chopin waltz.",
+    "lv": "Nostalģisks salona valsis - ideāls pirmais Šopēna valsis."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Chopin+Waltz+B+minor+Op+69+No+2",
+   "audio": "audio/waltz_bm.mp3"
+  },
+  {
+   "id": "nocturne_em",
+   "title": "Nocturne in E minor",
+   "opus": "Op. 72 No. 1",
+   "composer": "Frédéric Chopin",
+   "life": "1810-1849",
+   "year": 1827,
+   "era": "Romantic",
+   "level": 2,
+   "mood": "Melancholic",
+   "minutes": 4.5,
+   "blurb": {
+    "en": "Teenage Chopin's heartfelt song over wide, rocking arpeggios.",
+    "lv": "Jaunā Šopēna sirsnīga dziesma pār platiem, šūpojošiem arpēdžiem."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Chopin+Nocturne+E+minor+Op+72+No+1",
+   "audio": "audio/nocturne_em.mp3"
+  },
+  {
+   "id": "gondola",
+   "title": "Venetian Gondola Song",
+   "opus": "Op. 19 No. 6",
+   "composer": "Felix Mendelssohn",
+   "life": "1809-1847",
+   "year": 1830,
+   "era": "Romantic",
+   "level": 2,
+   "mood": "Calm",
+   "minutes": 2.5,
+   "blurb": {
+    "en": "A gently rocking boat song from the Songs without Words.",
+    "lv": "Maigi šūpojoša laivinieka dziesma no \"Dziesmām bez vārdiem\"."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Mendelssohn+Venetian+Gondola+Song+Op+19+No+6",
+   "audio": "audio/gondola.mp3"
+  },
+  {
+   "id": "raindrop",
+   "title": "Raindrop Prelude",
+   "opus": "Op. 28 No. 15",
+   "composer": "Frédéric Chopin",
+   "life": "1810-1849",
+   "year": 1839,
+   "era": "Romantic",
+   "level": 2,
+   "mood": "Melancholic",
+   "minutes": 5.5,
+   "blurb": {
+    "en": "A steady 'raindrop' note through sunshine and a dark storm.",
+    "lv": "Vienmērīga \"lietus lāses\" nots cauri saulei un tumšai vētrai."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Chopin+Raindrop+Prelude+Op+28+No+15",
+   "audio": "audio/raindrop.mp3"
+  },
+  {
+   "id": "entertainer",
+   "title": "The Entertainer",
+   "opus": "",
+   "composer": "Scott Joplin",
+   "life": "1868-1917",
+   "year": 1902,
+   "era": "Ragtime",
+   "level": 2,
+   "mood": "Playful",
+   "minutes": 4,
+   "blurb": {
+    "en": "The cheeky ragtime classic made famous by 'The Sting'.",
+    "lv": "Nebēdīgā regtaima klasika, ko slavenu padarīja filma \"Afēra\"."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Scott+Joplin+The+Entertainer+piano",
+   "audio": "audio/entertainer.mp3"
+  },
+  {
+   "id": "consolation3",
+   "title": "Consolation No. 3",
+   "opus": "S. 172",
+   "composer": "Franz Liszt",
+   "life": "1811-1886",
+   "year": 1850,
+   "era": "Romantic",
+   "level": 2,
+   "mood": "Calm",
+   "minutes": 4.5,
+   "blurb": {
+    "en": "Liszt at his most gentle - a melody that floats like a nocturne.",
+    "lv": "Lists vismaigākajā noskaņā - melodija, kas plūst kā noktirne."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Liszt+Consolation+No+3",
+   "audio": "audio/consolation3.mp3"
+  },
+  {
+   "id": "mountain_king",
+   "title": "In the Hall of the Mountain King",
+   "opus": "Op. 46 No. 4 (Peer Gynt)",
+   "composer": "Edvard Grieg",
+   "life": "1843-1907",
+   "year": 1875,
+   "era": "Romantic",
+   "level": 2,
+   "mood": "Dramatic",
+   "minutes": 2.5,
+   "blurb": {
+    "en": "The famous creeping theme that grows into a wild frenzy.",
+    "lv": "Slavenā ložņājošā tēma, kas izaug mežonīgā trakumā."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Grieg+In+the+Hall+of+the+Mountain+King+piano+solo",
+   "audio": "audio/mountain_king.mp3"
+  },
+  {
+   "id": "nocturne_9_2",
+   "title": "Nocturne in E-flat major",
+   "opus": "Op. 9 No. 2",
+   "composer": "Frédéric Chopin",
+   "life": "1810-1849",
+   "year": 1832,
+   "era": "Romantic",
+   "level": 3,
+   "mood": "Tender",
+   "minutes": 4.5,
+   "blurb": {
+    "en": "The most famous nocturne ever written. Requested by Mom.",
+    "lv": "Slavenākā jebkad uzrakstītā noktirne. Mammas vēlējums."
+   },
+   "requested": true,
+   "listen": "https://www.youtube.com/results?search_query=Chopin+Nocturne+Op+9+No+2+in+E+flat+major",
+   "audio": "audio/nocturne_9_2.mp3"
+  },
+  {
+   "id": "alla_turca",
+   "title": "Rondo alla Turca",
+   "opus": "K. 331, 3rd mvt",
+   "composer": "Wolfgang Amadeus Mozart",
+   "life": "1756-1791",
+   "year": 1783,
+   "era": "Classical",
+   "level": 3,
+   "mood": "Joyful",
+   "minutes": 3.5,
+   "blurb": {
+    "en": "Mozart's Turkish March - brilliant and impossible not to tap along to.",
+    "lv": "Mocarta \"Turku maršs\" - spožs, un nav iespējams nesist takti līdzi."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Mozart+Rondo+alla+Turca+piano",
+   "audio": "audio/alla_turca.mp3"
+  },
+  {
+   "id": "fantasia_dm",
+   "title": "Fantasia in D minor",
+   "opus": "K. 397",
+   "composer": "Wolfgang Amadeus Mozart",
+   "life": "1756-1791",
+   "year": 1782,
+   "era": "Classical",
+   "level": 3,
+   "mood": "Dramatic",
+   "minutes": 6,
+   "blurb": {
+    "en": "From shadowy improvisation to a sunny D-major ending.",
+    "lv": "No ēnainas improvizācijas līdz saulainām re mažora beigām."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Mozart+Fantasia+in+D+minor+K+397",
+   "audio": "audio/fantasia_dm.mp3"
+  },
+  {
+   "id": "arabesque1",
+   "title": "Arabesque No. 1",
+   "opus": "L. 66",
+   "composer": "Claude Debussy",
+   "life": "1862-1918",
+   "year": 1891,
+   "era": "Impressionist",
+   "level": 3,
+   "mood": "Calm",
+   "minutes": 4.5,
+   "blurb": {
+    "en": "Rippling triplets and golden light - young Debussy at his most lovely.",
+    "lv": "Viļņojošas triolas un zelta gaisma - jaunais Debisī visskaistākajā noskaņā."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Debussy+Arabesque+No+1",
+   "audio": "audio/arabesque1.mp3"
+  },
+  {
+   "id": "clair_de_lune",
+   "title": "Clair de lune",
+   "opus": "Suite bergamasque, L. 75",
+   "composer": "Claude Debussy",
+   "life": "1862-1918",
+   "year": 1905,
+   "era": "Impressionist",
+   "level": 3,
+   "mood": "Calm",
+   "minutes": 5,
+   "blurb": {
+    "en": "Moonlight in sound - perhaps the most loved piano piece of all.",
+    "lv": "Mēnessgaisma skaņās - varbūt pats mīlētākais klavierskaņdarbs."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Debussy+Clair+de+lune",
+   "audio": "audio/clair_de_lune.mp3"
+  },
+  {
+   "id": "impromptu3",
+   "title": "Impromptu in G-flat major",
+   "opus": "Op. 90 No. 3, D. 899",
+   "composer": "Franz Schubert",
+   "life": "1797-1828",
+   "year": 1827,
+   "era": "Romantic",
+   "level": 3,
+   "mood": "Calm",
+   "minutes": 6,
+   "blurb": {
+    "en": "An endless song floating over shimmering accompaniment.",
+    "lv": "Bezgalīga dziesma, kas peld pār mirdzošu pavadījumu."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Schubert+Impromptu+Op+90+No+3+G+flat",
+   "audio": "audio/impromptu3.mp3"
+  },
+  {
+   "id": "impromptu2",
+   "title": "Impromptu in E-flat major",
+   "opus": "Op. 90 No. 2, D. 899",
+   "composer": "Franz Schubert",
+   "life": "1797-1828",
+   "year": 1827,
+   "era": "Romantic",
+   "level": 3,
+   "mood": "Playful",
+   "minutes": 4.5,
+   "blurb": {
+    "en": "Rushing, silky scales with a fiery middle section.",
+    "lv": "Steidzīgas, zīdainas gammas ar ugunīgu vidusdaļu."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Schubert+Impromptu+Op+90+No+2+E+flat",
+   "audio": "audio/impromptu2.mp3"
+  },
+  {
+   "id": "maple_leaf",
+   "title": "Maple Leaf Rag",
+   "opus": "",
+   "composer": "Scott Joplin",
+   "life": "1868-1917",
+   "year": 1899,
+   "era": "Ragtime",
+   "level": 3,
+   "mood": "Playful",
+   "minutes": 3,
+   "blurb": {
+    "en": "The 'King of Rags' - the hit that launched ragtime.",
+    "lv": "\"Regtaimu karalis\" - hits, ar kuru sākās regtaims."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Scott+Joplin+Maple+Leaf+Rag+piano",
+   "audio": "audio/maple_leaf.mp3"
+  },
+  {
+   "id": "minute_waltz",
+   "title": "Minute Waltz",
+   "opus": "Op. 64 No. 1",
+   "composer": "Frédéric Chopin",
+   "life": "1810-1849",
+   "year": 1847,
+   "era": "Romantic",
+   "level": 3,
+   "mood": "Playful",
+   "minutes": 2,
+   "blurb": {
+    "en": "A little dog chasing its tail - light, fast and charming.",
+    "lv": "Mazs sunītis, kas ķer savu asti - viegls, ātrs un burvīgs."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Chopin+Minute+Waltz+Op+64+No+1",
+   "audio": "audio/minute_waltz.mp3"
+  },
+  {
+   "id": "intermezzo",
+   "title": "Intermezzo in A major",
+   "opus": "Op. 118 No. 2",
+   "composer": "Johannes Brahms",
+   "life": "1833-1897",
+   "year": 1893,
+   "era": "Romantic",
+   "level": 3,
+   "mood": "Tender",
+   "minutes": 6,
+   "blurb": {
+    "en": "Late Brahms: warm, intimate, deeply loving.",
+    "lv": "Vēlīnais Brāmss: silts, intīms, dziļi mīlošs."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Brahms+Intermezzo+Op+118+No+2",
+   "audio": "audio/intermezzo.mp3"
+  },
+  {
+   "id": "rach_csharp",
+   "title": "Prelude in C-sharp minor",
+   "opus": "Op. 3 No. 2",
+   "composer": "Sergei Rachmaninoff",
+   "life": "1873-1943",
+   "year": 1892,
+   "era": "Romantic",
+   "level": 3,
+   "mood": "Dramatic",
+   "minutes": 4,
+   "blurb": {
+    "en": "Three massive bell chords - the piece that made Rachmaninoff famous.",
+    "lv": "Trīs vareni zvanu akordi - skaņdarbs, kas padarīja Rahmaņinovu slavenu."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Rachmaninoff+Prelude+C+sharp+minor+Op+3+No+2",
+   "audio": "audio/rach_csharp.mp3"
+  },
+  {
+   "id": "fantaisie_impromptu",
+   "title": "Fantaisie-Impromptu",
+   "opus": "Op. 66",
+   "composer": "Frédéric Chopin",
+   "life": "1810-1849",
+   "year": 1834,
+   "era": "Romantic",
+   "level": 4,
+   "mood": "Dramatic",
+   "minutes": 5,
+   "blurb": {
+    "en": "Swirling, stormy runs around one of Chopin's sweetest melodies.",
+    "lv": "Virpuļojoši, vētraini pasāži ap vienu no Šopēna saldākajām melodijām."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Chopin+Fantaisie+Impromptu+Op+66",
+   "audio": "audio/fantaisie_impromptu.mp3"
+  },
+  {
+   "id": "revolutionary",
+   "title": "Revolutionary Etude",
+   "opus": "Op. 10 No. 12",
+   "composer": "Frédéric Chopin",
+   "life": "1810-1849",
+   "year": 1831,
+   "era": "Romantic",
+   "level": 4,
+   "mood": "Dramatic",
+   "minutes": 2.5,
+   "blurb": {
+    "en": "Chopin's furious reaction to the fall of Warsaw.",
+    "lv": "Šopēna niknā atbilde uz Varšavas krišanu."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Chopin+Revolutionary+Etude+Op+10+No+12",
+   "audio": "audio/revolutionary.mp3"
+  },
+  {
+   "id": "moonlight3",
+   "title": "Moonlight Sonata, 3rd mvt",
+   "opus": "Op. 27 No. 2",
+   "composer": "Ludwig van Beethoven",
+   "life": "1770-1827",
+   "year": 1801,
+   "era": "Classical",
+   "level": 4,
+   "mood": "Dramatic",
+   "minutes": 7,
+   "blurb": {
+    "en": "The stormy finale - pure fire after the famous calm opening.",
+    "lv": "Vētrainais fināls - tīra uguns pēc slavenā mierīgā sākuma."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Beethoven+Moonlight+Sonata+3rd+movement",
+   "audio": "audio/moonlight3.mp3"
+  },
+  {
+   "id": "great_gate",
+   "title": "The Great Gate of Kiev",
+   "opus": "Pictures at an Exhibition",
+   "composer": "Modest Mussorgsky",
+   "life": "1839-1881",
+   "year": 1874,
+   "era": "Romantic",
+   "level": 4,
+   "mood": "Majestic",
+   "minutes": 5.5,
+   "blurb": {
+    "en": "Grand hymns and ringing bells - a cathedral in sound.",
+    "lv": "Vareni himni un skanoši zvani - katedrāle skaņās."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Mussorgsky+Great+Gate+of+Kiev+piano",
+   "audio": "audio/great_gate.mp3"
+  },
+  {
+   "id": "rach_gminor",
+   "title": "Prelude in G minor",
+   "opus": "Op. 23 No. 5",
+   "composer": "Sergei Rachmaninoff",
+   "life": "1873-1943",
+   "year": 1901,
+   "era": "Romantic",
+   "level": 4,
+   "mood": "Majestic",
+   "minutes": 4,
+   "blurb": {
+    "en": "A thundering march with a dreamy, lyrical heart.",
+    "lv": "Dārdošs maršs ar sapņainu, lirisku sirdi."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Rachmaninoff+Prelude+G+minor+Op+23+No+5",
+   "audio": "audio/rach_gminor.mp3"
+  },
+  {
+   "id": "troldhaugen",
+   "title": "Wedding Day at Troldhaugen",
+   "opus": "Op. 65 No. 6",
+   "composer": "Edvard Grieg",
+   "life": "1843-1907",
+   "year": 1896,
+   "era": "Romantic",
+   "level": 4,
+   "mood": "Joyful",
+   "minutes": 6,
+   "blurb": {
+    "en": "A festive wedding procession at Grieg's own home.",
+    "lv": "Svinīgs kāzu gājiens paša Grīga mājās."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Grieg+Wedding+Day+at+Troldhaugen",
+   "audio": "audio/troldhaugen.mp3"
+  },
+  {
+   "id": "ballade1",
+   "title": "Ballade No. 1 in G minor",
+   "opus": "Op. 23",
+   "composer": "Frédéric Chopin",
+   "life": "1810-1849",
+   "year": 1835,
+   "era": "Romantic",
+   "level": 4,
+   "mood": "Dramatic",
+   "minutes": 9,
+   "blurb": {
+    "en": "A whole novel in music - and one of the summits of the piano repertoire.",
+    "lv": "Vesels romāns mūzikā - viena no klavierrepertuāra virsotnēm."
+   },
+   "requested": false,
+   "listen": "https://www.youtube.com/results?search_query=Chopin+Ballade+No+1+G+minor",
+   "audio": "audio/ballade1.mp3"
+  }
+ ]
+}

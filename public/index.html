@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14112b">
+<title>Encore</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#logo"/></svg><span>Encore</span></div>
+  <div class="top-right">
+    <span class="counter" id="counter"></span>
+    <button class="lang" id="langBtn" type="button" aria-label="Valoda / Language">EN</button>
+  </div>
+</header>
+
+<main>
+  <!-- Welcome -->
+  <section class="screen" id="welcome">
+    <div class="welcome-card">
+      <svg class="hero-logo" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo"/></svg>
+      <h1 data-t="welcomeTitle"></h1>
+      <p class="lead" data-t="welcomeLead"></p>
+      <ol class="how">
+        <li><span class="dot play">▶</span><span data-t="how1"></span></li>
+        <li><span class="dot no">✕</span><span data-t="how2"></span></li>
+        <li><span class="dot yes">♥</span><span data-t="how3"></span></li>
+        <li><span class="dot love">★</span><span data-t="how4"></span></li>
+      </ol>
+      <label class="name-label" for="nameInput" data-t="nameLabel"></label>
+      <input id="nameInput" class="name-input" type="text" maxlength="40" autocomplete="name" enterkeyhint="go">
+      <button class="primary" id="startBtn" type="button" data-t="start"></button>
+      <p class="fine" data-t="privacy"></p>
+    </div>
+  </section>
+
+  <!-- Swiping -->
+  <section class="screen hidden" id="play">
+    <div class="progress"><div class="progress-fill" id="deckProgress"></div></div>
+    <div class="stack" id="stack"></div>
+
+    <div class="player">
+      <button class="ctrl" id="back15" type="button" aria-label="-15 s">↺<small>15</small></button>
+      <button class="ctrl big" id="playBtn" type="button" aria-label="Play">▶</button>
+      <button class="ctrl" id="fwd30" type="button" aria-label="+30 s">↻<small>30</small></button>
+      <div class="seek" id="seek" role="slider" aria-label="Position" tabindex="0">
+        <div class="seek-fill" id="seekFill"></div>
+      </div>
+      <div class="time" id="time">0:00 / 0:00</div>
+    </div>
+
+    <div class="actions">
+      <button class="act undo" id="undoBtn" type="button" data-tl="undo"><span>↶</span><em data-t="undo"></em></button>
+      <button class="act no" id="noBtn" type="button" data-tl="no"><span>✕</span><em data-t="no"></em></button>
+      <button class="act love" id="loveBtn" type="button" data-tl="love"><span>★</span><em data-t="love"></em></button>
+      <button class="act yes" id="yesBtn" type="button" data-tl="yes"><span>♥</span><em data-t="yes"></em></button>
+      <button class="act skip" id="skipBtn" type="button" data-tl="later"><span>⤼</span><em data-t="later"></em></button>
+    </div>
+    <p class="hint" data-t="hint"></p>
+  </section>
+
+  <!-- Done -->
+  <section class="screen hidden" id="done">
+    <div class="done-card">
+      <svg class="hero-logo" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo"/></svg>
+      <h1 data-t="doneTitle"></h1>
+      <p class="lead" id="doneLead"></p>
+      <div id="doneLists"></div>
+      <div class="done-buttons">
+        <button class="secondary" id="reviewBtn" type="button" data-t="review"></button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<audio id="audio" preload="auto"></audio>
+<audio id="preload" preload="auto" muted></audio>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="logo" viewBox="0 0 32 32">
+    <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb35c"/><stop offset="1" stop-color="#ff5c8a"/></linearGradient></defs>
+    <path fill="url(#lg)" d="M16 29s-11-6.6-11-15.2C5 9.4 8.3 6.5 11.7 6.5c2 0 3.4 1 4.3 2.3.9-1.3 2.3-2.3 4.3-2.3 3.4 0 6.7 2.9 6.7 7.3C27 22.4 16 29 16 29z"/>
+    <path fill="#14112b" d="M18.6 10.2v8.4a2.6 2.6 0 1 1-1.4-2.3v-7.6l5 1.3v2.1z"/>
+  </symbol>
+</svg>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
